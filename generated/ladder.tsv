@@ -1,0 +1,49 @@
+level	seat	cell	vendor	cell_level	promoted	hull	theta	cost_index	n_src	ladder_round
++4	1	astra 6.3|max	OpenAI	+4		1	2.431	5.377	16	r22
++4	2	gemini 4 neon|xhigh	Google	+4		3	2.126	5.649	17	r22
++4	3	astra 6.2|max	OpenAI	+4		2	2.146	3.509	17	r22
++3	1	sol 6.1|max	OpenAI	+3		1	1.779	0.562	33	r22
++3	2	fable 5.2|max	Claude	+3		4	2.067	11.199	24	r22
++3	3	gemini 4 neon|high	Google	+3		6	1.905	3.281	1	r22
++3	4	sol 6.2|max	OpenAI	+3		2	1.895	0.886	17	r22
++3	5	astra 6.2|xhigh	OpenAI	+3		3	2.000	2.211	1	r22
++2	1	sol 6.2|medium	OpenAI	+2		1	1.524	0.360	1	r22
++2	2	gemini 4 neon|medium	Google	+2		8	1.667	1.667	1	r22
++2	3	fable 5.2|high	Claude	+3	예	4	2.056	3.908	7	r22
++2	4	sol 6.1|max	OpenAI	+3	예	1	1.779	0.562	33	r22
++2	5	opus 5.5|xhigh	Claude	+2		10	1.682	2.736	4	r22
++1	1	sol 6.2|medium	OpenAI	+2	예	1	1.524	0.360	1	r22
++1	2	opus 5.5|medium	Claude	+1		11	1.390	1.341	4	r22
++1	3	gemini 4 carbon|low	Google	+1		12	1.401	1.476	4	r22
++1	4	sol 6.1|high	OpenAI	+1		5	1.456	0.490	7	r22
++1	5	astra 6|low	OpenAI	+1		10	1.422	1.292	5	r22
+0	1	sol 6.2|low	OpenAI	0		2	1.000	0.158	1	r22
+0	2	gemini 4 hydrogen|medium	Google	0		10	1.043	0.662	2	r22
+0	3	opus 5.5|medium	Claude	+1	예	11	1.390	1.341	4	r22
+0	4	terra 6.1|high	OpenAI	0		5	1.095	0.228	1	r22
+0	5	sol 6.1|medium	OpenAI	0		6	1.295	0.356	4	r22
+-1	1	terra 6.1|medium	OpenAI	-1		4	0.895	0.149	2	r22
+-1	2	haiku 5.5|xhigh	Claude	-1		9	0.819	0.343	5	r22
+-1	3	grok 4.6|xhigh	xAI	-1		19	0.820	1.785	23	r22
+-1	4	sol 6.2|low	OpenAI	0	예	2	1.000	0.158	1	r22
+-1	5	opus 5.5|medium	Claude	+1	예	11	1.390	1.341	4	r22
+-2	1	luna 6|max	OpenAI	-2		3	0.667	0.096	26	r22
+-2	2	haiku 5.5|xhigh	Claude	-1	예	9	0.819	0.343	5	r22
+-2	3	grok 4.6|medium	xAI	-2		18	0.723	1.416	4	r22
+-2	4	terra 6.1|medium	OpenAI	-1	예	4	0.895	0.149	2	r22
+-2	5	luna 5.6|max	OpenAI	-2		10	0.659	0.441	29	r22
+-3	1	terra 6.1|low	OpenAI	-3		2	0.429	0.062	1	r22
+-3	2	mimo 2.6 pro|none	Xiaomi	-3		6	0.450	0.138	14	r22
+-3	3	haiku 5.5|high	Claude	-3		7	0.568	0.194	5	r22
+-3	4	grok 4.5|high	xAI	-3		19	0.497	1.252	16	r22
+-3	5	luna 6|max	OpenAI	-2	예	3	0.667	0.096	26	r22
+-4	1	terra 6.1|low	OpenAI	-3	예	2	0.429	0.062	1	r22
+-4	2	mimo 2.6 flash|none	Xiaomi	-4		3	0.371	0.072	4	r22
+-4	3	haiku 5.5|medium	Claude	-4		5	0.246	0.088	5	r22
+-4	4	grok 4.6|low	xAI	-4		14	0.380	0.629	4	r22
+-4	5	luna 6|xhigh	OpenAI	-4		6	0.234	0.110	3	r22
+-5	1	luna 6|low	OpenAI	-5		1	-0.489	0.013	3	r22
+-5	2	haiku 5.5|low	Claude	-5		2	-0.052	0.043	6	r22
+-5	3	gemini 4 hydrogen|low	Google	-5		8	0.168	0.179	2	r22
+-5	4	terra 6.1|low	OpenAI	-3	예	2	0.429	0.062	1	r22
+-5	5	luna 5.6|low	OpenAI	-5		3	-0.577	0.058	9	r22

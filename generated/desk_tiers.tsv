@@ -1,0 +1,126 @@
+cell	tier	seat_tiers	theta	cost	cost_raw	anchor	level	vendor	n_src	hull
+luna 6|low	B1	B1:1	-0.489	0.0099	0.0128	0.775360	-5	OpenAI	3	1
+terra 6.1|low	B2	B2:1	0.429	0.0485	0.0625	0.775360	-3	OpenAI	1	2
+luna 6|high	B2	B2:3	0.212	0.0588	0.0759	0.775360	-5	OpenAI	4	4
+luna 6|medium	B2	B2:5	0.029	0.0337	0.0435	0.775360	-5	OpenAI	4	2
+haiku 5.5|low	B2	B2:2	-0.052	0.0333	0.0430	0.775360	-5	Claude	6	2
+luna 5.6|low	B2	B2:4	-0.577	0.0451	0.0582	0.775360	-5	OpenAI	9	3
+sol 6.2|low	B3	B3:1	1.000	0.1224	0.1579	0.775360	0	OpenAI	1	2
+terra 6.1|medium	B3	B3:5	0.895	0.1156	0.1491	0.775360	-1	OpenAI	2	4
+luna 6|max	B3		0.667	0.0747	0.0963	0.775360	-2	OpenAI	26	3
+haiku 5.5|high	B3	B3:2	0.568	0.1502	0.1937	0.775360	-3	Claude	5	7
+mimo 2.6 pro|none	B3	B3:3,B4:3,B5:5,B6:5,B7:5	0.450	0.1071	0.1381	0.775360	-3	Xiaomi	14	6
+mimo 2.6 flash|none	B3		0.371	0.0562	0.0725	0.775360	-4	Xiaomi	4	3
+haiku 5.5|medium	B3		0.246	0.0686	0.0885	0.775360	-4	Claude	5	5
+luna 6|xhigh	B3		0.234	0.0855	0.1103	0.775360	-4	OpenAI	3	6
+gemini 4 hydrogen|low	B3	B3:4,B4:5	0.168	0.1392	0.1795	0.775360	-5	Google	2	8
+luna 5.6|medium	B3		-0.268	0.0913	0.1178	0.775360	-5	OpenAI	6	7
+sol 6.2|xhigh	B4	B4:1	1.715	0.4421	0.5702	0.775360	+2	OpenAI	1	3
+sol 6.2|high	B4		1.667	0.3809	0.4912	0.775360	+2	OpenAI	1	2
+sol 6.2|medium	B4		1.524	0.2788	0.3596	0.775360	+2	OpenAI	1	1
+sol 6.1|high	B4		1.456	0.3797	0.4897	0.775360	+1	OpenAI	7	5
+sol 6.1|medium	B4		1.295	0.2757	0.3556	0.775360	0	OpenAI	4	6
+astra 6.2|low	B4		1.238	0.4489	0.5789	0.775360	0	OpenAI	1	9
+terra 6.1|xhigh	B4		1.191	0.2721	0.3509	0.775360	0	OpenAI	1	7
+astra 6.3|low	B4		1.095	0.2653	0.3421	0.775360	0	OpenAI	1	8
+terra 6.1|high	B4		1.095	0.1769	0.2281	0.775360	0	OpenAI	1	5
+haiku 5.5|max	B4	B4:2	0.921	0.4657	0.6006	0.775360	-1	Claude	14	11
+sol 6.1|low	B4		0.850	0.1960	0.2528	0.775360	-1	OpenAI	3	7
+haiku 5.5|xhigh	B4		0.819	0.2657	0.3427	0.775360	-1	Claude	5	9
+sol 6|medium	B4		0.757	0.4121	0.5315	0.775360	-2	OpenAI	3	11
+luna 5.6|max	B4		0.659	0.3419	0.4410	0.775360	-2	OpenAI	29	10
+sonnet 5.5|medium	B4		0.501	0.3446	0.4444	0.775360	-3	Claude	4	11
+grok 4.6|low	B4	B4:4	0.380	0.4878	0.6291	0.775360	-4	xAI	4	14
+luna 5.6|xhigh	B4		0.367	0.3707	0.4781	0.775360	-4	OpenAI	5	12
+sonnet 5.5|low	B4		0.305	0.2518	0.3247	0.775360	-4	Claude	4	10
+sol 6|low	B4		0.260	0.3028	0.3905	0.775360	-4	OpenAI	2	11
+luna 5.6|high	B4		0.212	0.2232	0.2879	0.775360	-4	OpenAI	4	9
+sol 5.6|low	B4		0.151	0.5296	0.6831	0.775360	-5	OpenAI	8	15
+terra 5.6|medium	B4		0.093	0.3669	0.4732	0.775360	-5	OpenAI	6	13
+terra 5.6|low	B4		-0.092	0.2723	0.3512	0.775360	-5	OpenAI	8	11
+sonnet 5|low	B4		-0.339	0.3409	0.4397	0.775360	-5	Claude	3	12
+astra 6.3|high	B5	B5:1	1.953	1.3263	1.7105	0.775360	+3	OpenAI	1	3
+astra 6.2|high	B5		1.905	1.4079	1.8158	0.775360	+3	OpenAI	1	5
+sol 6.2|max	B5		1.895	0.6870	0.8860	0.775360	+3	OpenAI	17	2
+sol 6.1|max	B5		1.779	0.4358	0.5621	0.775360	+3	OpenAI	33	1
+astra 6.2|medium	B5		1.762	1.1019	1.4211	0.775360	+3	OpenAI	1	6
+astra 6.3|medium	B5		1.762	0.6870	0.8860	0.775360	+3	OpenAI	1	4
+terra 6.1|max	B5		1.742	0.4864	0.6273	0.775360	+2	OpenAI	18	3
+gemini 4 neon|medium	B5	B5:2	1.667	1.2923	1.6667	0.775360	+2	Google	1	8
+astra 6|medium	B5		1.628	1.3057	1.6840	0.775360	+2	OpenAI	5	9
+sol 6.1|xhigh	B5		1.573	0.4886	0.6301	0.775360	+2	OpenAI	3	5
+opus 5.5|high	B5	B5:3	1.538	1.2977	1.6737	0.775360	+2	Claude	11	10
+sol 6|max	B5		1.531	0.7385	0.9525	0.775360	+2	OpenAI	28	7
+gemini 4 hydrogen|high	B5		1.519	1.3981	1.8032	0.775360	+2	Google	3	11
+astra 6|low	B5		1.422	1.0020	1.2923	0.775360	+1	OpenAI	5	10
+gemini 4 carbon|low	B5		1.401	1.1447	1.4764	0.775360	+1	Google	4	12
+opus 5.5|medium	B5		1.390	1.0400	1.3413	0.775360	+1	Claude	4	11
+sonnet 5.5|xhigh	B5		1.310	1.0598	1.3669	0.775360	0	Claude	13	13
+gemini 4 neon|low	B5		1.143	0.5985	0.7719	0.775360	0	Google	1	10
+gemini 4 hydrogen|medium	B5		1.043	0.5131	0.6618	0.775360	0	Google	2	10
+sol 6|xhigh	B5		0.991	0.6957	0.8972	0.775360	-1	OpenAI	2	13
+opus 5|medium	B5		0.960	1.1852	1.5286	0.775360	-1	Claude	4	15
+terra 5.6|max	B5		0.935	1.2071	1.5568	0.775360	-1	OpenAI	29	16
+sonnet 5.5|high	B5		0.905	0.6543	0.8439	0.775360	-1	Claude	7	14
+sol 6|high	B5		0.887	0.5372	0.6928	0.775360	-1	OpenAI	4	12
+grok 4.6|xhigh	B5	B5:4,B6:4,B7:4	0.820	1.3839	1.7849	0.775360	-1	xAI	23	19
+opus 5.5|low	B5		0.819	0.5709	0.7363	0.775360	-1	Claude	4	13
+sol 5.6|high	B5		0.814	1.3056	1.6839	0.775360	-2	OpenAI	6	18
+grok 4.6|medium	B5		0.723	1.0982	1.4164	0.775360	-2	xAI	4	18
+sol 5.6|medium	B5		0.643	0.8755	1.1291	0.775360	-2	OpenAI	6	16
+opus 5|low	B5		0.631	0.9076	1.1705	0.775360	-2	Claude	8	17
+terra 5.6|xhigh	B5		0.567	0.8855	1.1420	0.775360	-3	OpenAI	5	18
+sonnet 5|xhigh	B5		0.506	1.2638	1.6299	0.775360	-3	Claude	18	20
+grok 4.5|high	B5		0.497	0.9709	1.2522	0.775360	-3	xAI	16	19
+grok 4.6|high	B5		0.483	1.3727	1.7704	0.775360	-3	xAI	13	21
+terra 5.6|high	B5		0.399	0.6068	0.7826	0.775360	-4	OpenAI	4	15
+grok 4.5|low	B5		0.373	1.1105	1.4322	0.775360	-4	xAI	3	20
+grok 4.7|low	B5		0.317	0.7565	0.9757	0.775360	-4	xAI	4	17
+sonnet 5|high	B5		0.280	0.8216	1.0597	0.775360	-4	Claude	4	18
+sonnet 5|medium	B5		-0.009	0.5654	0.7292	0.775360	-5	Claude	2	16
+haiku 4.5|none	B5		-0.910	0.5480	0.7068	0.775360	-5	Claude	19	16
+astra 6.3|max	B6	B6:1,B7:1	2.431	4.1693	5.3772	0.775360	+4	OpenAI	16	1
+astra 6.2|max	B6		2.146	2.7206	3.5088	0.775360	+4	OpenAI	17	2
+gemini 4 neon|xhigh	B6	B6:2,B7:2	2.126	4.3801	5.6491	0.775360	+4	Google	17	3
+fable 5.2|high	B6	B6:3	2.056	3.0299	3.9077	0.775360	+3	Claude	7	4
+astra 6.2|xhigh	B6		2.000	1.7139	2.2105	0.775360	+3	OpenAI	1	3
+astra 6.3|xhigh	B6		2.000	1.8636	2.4035	0.775360	+3	OpenAI	1	4
+gemini 4 neon|high	B6		1.905	2.5437	3.2807	0.775360	+3	Google	1	6
+gemini 4 carbon|high	B6		1.854	2.8262	3.6450	0.775360	+3	Google	23	7
+astra 6|max	B6		1.847	2.1517	2.7751	0.775360	+3	OpenAI	33	7
+gemini 4 carbon|medium	B6		1.754	1.8164	2.3427	0.775360	+3	Google	5	8
+astra 6|high	B6		1.725	1.6108	2.0775	0.775360	+2	OpenAI	11	8
+astra 6|xhigh	B6		1.724	1.8591	2.3977	0.775360	+2	OpenAI	5	9
+opus 5.5|max	B6		1.684	3.1713	4.0901	0.775360	+2	Claude	33	10
+opus 5.5|xhigh	B6		1.682	2.1210	2.7355	0.775360	+2	Claude	4	10
+gemini 4 hydrogen|xhigh	B6		1.619	2.1492	2.7719	0.775360	+2	Google	1	11
+fable 5.2|medium	B6		1.601	1.7505	2.2576	0.775360	+2	Claude	4	11
+fable 5.2|xhigh	B6		1.581	4.2036	5.4215	0.775360	+2	Claude	12	12
+fable 5.2|low	B6		1.468	1.4679	1.8932	0.775360	+1	Claude	4	12
+fable 5.1|xhigh	B6		1.418	3.8975	5.0267	0.775360	+1	Claude	5	13
+fable 5|xhigh	B6		1.391	4.2360	5.4633	0.775360	+1	Claude	5	15
+fable 5.1|high	B6		1.374	2.5224	3.2532	0.775360	+1	Claude	9	14
+sonnet 5.5|max	B6		1.345	2.9617	3.8198	0.775360	0	Claude	21	15
+sol 5.6|max	B6		1.263	1.6435	2.1196	0.775360	0	OpenAI	32	14
+opus 5|xhigh	B6		1.258	1.9520	2.5176	0.775360	0	Claude	6	15
+opus 5|max	B6		1.217	2.7810	3.5867	0.775360	0	Claude	32	16
+fable 5.1|medium	B6		1.188	1.9197	2.4759	0.775360	0	Claude	5	16
+fable 5|high	B6		1.149	3.2838	4.2352	0.775360	0	Claude	11	17
+opus 5|high	B6		1.116	1.9786	2.5519	0.775360	0	Claude	10	17
+fable 5|medium	B6		1.006	3.7347	4.8167	0.775360	0	Claude	3	18
+fable 5.1|low	B6		0.996	1.5464	1.9944	0.775360	-1	Claude	5	17
+sol 5.6|xhigh	B6		0.979	1.8491	2.3848	0.775360	-1	OpenAI	6	18
+grok 4.7|medium	B6		0.778	2.3293	3.0042	0.775360	-2	xAI	3	20
+opus 4.8|max	B6		0.719	3.3350	4.3012	0.775360	-2	Claude	30	21
+opus 4.8|medium	B6		0.638	3.3210	4.2832	0.775360	-2	Claude	3	22
+grok 4.5|medium	B6		0.635	1.9955	2.5737	0.775360	-2	xAI	2	21
+fable 5|low	B6		0.603	2.6987	3.4806	0.775360	-2	Claude	6	23
+opus 4.8|high	B6		0.586	1.9938	2.5714	0.775360	-2	Claude	10	22
+grok 4.7|high	B6		0.569	3.4414	4.4385	0.775360	-2	xAI	9	24
+grok 4.7|xhigh	B6		0.459	2.7862	3.5934	0.775360	-3	xAI	25	25
+opus 4.8|low	B6		0.449	2.3898	3.0822	0.775360	-3	Claude	7	24
+sonnet 5|max	B6		0.247	2.0070	2.5885	0.775360	-4	Claude	13	23
+opus 4.8|xhigh	B6		-0.268	1.5151	1.9540	0.775360	-5	Claude	5	22
+fable 5.2|max	B7	B7:3	2.067	8.6833	11.1991	0.775360	+3	Claude	24	4
+fable 5.1|max	B7		1.406	4.3342	5.5899	0.775360	+1	Claude	29	14
+fable 5|max	B7		1.259	5.6436	7.2787	0.775360	0	Claude	31	16

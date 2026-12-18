@@ -1,0 +1,633 @@
+cell	level	rank	hull	theta	cost_index	n_src	vendor	callable
+astra 6.3|max	+4	1	1	2.431	5.377	16	OpenAI	예
+astra 6.2|max	+4	2	2	2.146	3.509	17	OpenAI	예
+gemini 4 neon|xhigh	+4	3	3	2.126	5.649	17	Google	예
+fable 5.2|max	+3	5	4	2.067	11.199	24	Claude	예
+fable 5.2|high	+3	6	4	2.056	3.908	7	Claude	예
+astra 6.3|none	+3	16		2.048	16.254	1	OpenAI	아니오
+astra 6.2|xhigh	+3	3	3	2.000	2.211	1	OpenAI	예
+astra 6.3|xhigh	+3	7	4	2.000	2.404	1	OpenAI	예
+astra 6.3|high	+3	4	3	1.953	1.710	1	OpenAI	예
+astra 6.2|high	+3	9	5	1.905	1.816	1	OpenAI	예
+gemini 4 neon|high	+3	10	6	1.905	3.281	1	Google	예
+sol 6.2|max	+3	2	2	1.895	0.886	17	OpenAI	예
+gemini 4 carbon|high	+3	12	7	1.854	3.645	23	Google	예
+astra 6|max	+3	13	7	1.847	2.775	33	OpenAI	예
+sol 6.1|max	+3	1	1	1.779	0.562	33	OpenAI	예
+gemini 4 carbon|max	+3	15		1.778		3	Google	아니오
+astra 6.2|medium	+3	11	6	1.762	1.421	1	OpenAI	예
+astra 6.3|medium	+3	8	4	1.762	0.886	1	OpenAI	예
+gemini 4 carbon|medium	+3	14	8	1.754	2.343	5	Google	예
+terra 6.1|max	+2	3	3	1.742	0.627	18	OpenAI	예
+astra 6|high	+2	7	8	1.725	2.078	11	OpenAI	예
+astra 6|xhigh	+2	9	9	1.724	2.398	5	OpenAI	예
+sol 6.2|xhigh	+2	4	3	1.715	0.570	1	OpenAI	예
+opus 5.5|max	+2	11	10	1.684	4.090	33	Claude	예
+opus 5.5|xhigh	+2	12	10	1.682	2.736	4	Claude	예
+gemini 4|xhigh	+2	18		1.677		14	Google	아니오
+gemini 4 neon|medium	+2	8	8	1.667	1.667	1	Google	예
+sol 6.2|high	+2	2	2	1.667	0.491	1	OpenAI	예
+jev 1.13.0|none	+2	19		1.664		2	기타	아니오
+gemini 4 argon|high	+2	20		1.635	1.970	24	Google	아니오
+astra 6|medium	+2	10	9	1.628	1.684	5	OpenAI	예
+gemini 4 hydrogen|xhigh	+2	16	11	1.619	2.772	1	Google	예
+fable 5.2|medium	+2	14	11	1.601	2.258	4	Claude	예
+fable 5.2|none	+2	21		1.585	4.970	2	Claude	아니오
+fable 5.2|xhigh	+2	17	12	1.581	5.421	12	Claude	예
+sol 6.1|xhigh	+2	5	5	1.573	0.630	3	OpenAI	예
+gemini 4 argon|max	+2	22		1.567		3	Google	아니오
+opus 5.5|high	+2	13	10	1.538	1.674	11	Claude	예
+sol 6|max	+2	6	7	1.531	0.953	28	OpenAI	예
+sol 6.2|medium	+2	1	1	1.524	0.360	1	OpenAI	예
+gemini 4 hydrogen|high	+2	15	11	1.519	1.803	3	Google	예
+fable 5.2|low	+1	4	12	1.468	1.893	4	Claude	예
+sol 6.1|high	+1	1	5	1.456	0.490	7	OpenAI	예
+astra 6|low	+1	2	10	1.422	1.292	5	OpenAI	예
+fable 5.1|xhigh	+1	6	13	1.418	5.027	5	Claude	예
+fable 5.1|max	+1	7	14	1.406	5.590	29	Claude	예
+gemini 4 carbon|low	+1	5	12	1.401	1.476	4	Google	예
+fable 5|xhigh	+1	9	15	1.391	5.463	5	Claude	예
+opus 5.5|medium	+1	3	11	1.390	1.341	4	Claude	예
+fable 5.1|high	+1	8	14	1.374	3.253	9	Claude	예
+gemini 4 argon|medium	+1	10		1.361	1.315	5	Google	아니오
+sonnet 5.5|max	0	11	15	1.345	3.820	21	Claude	예
+gemini 4 carbon|none	0	19		1.332	1.978	10	Google	아니오
+sonnet 5.5|xhigh	0	9	13	1.310	1.367	13	Claude	예
+sol 6.1|medium	0	3	6	1.295	0.356	4	OpenAI	예
+minimax m4|max	0	29		1.286	1.526	1	기타	아니오
+opus 5.5|none	0	20		1.274	5.476	13	Claude	아니오
+sol 5.6|max	0	10	14	1.263	2.120	32	OpenAI	예
+fable 5|max	0	13	16	1.259	7.279	31	Claude	예
+opus 5|xhigh	0	12	15	1.258	2.518	6	Claude	예
+fable 5.1|none	0	21		1.252	6.994	12	Claude	아니오
+astra 6.2|low	0	6	9	1.238	0.579	1	OpenAI	예
+astra 6|none	0	22		1.231	3.341	17	OpenAI	아니오
+opus 5|max	0	14	16	1.217	3.587	32	Claude	예
+inkling 2 small|xhigh	0	23		1.201	0.797	2	기타	아니오
+terra 6.1|xhigh	0	4	7	1.191	0.351	1	OpenAI	예
+fable 5.1|medium	0	15	16	1.188	2.476	5	Claude	예
+sol 6.1|none	0	24		1.155	0.739	10	OpenAI	아니오
+fable 5|high	0	16	17	1.149	4.235	11	Claude	예
+gemini 4 neon|low	0	8	10	1.143	0.772	1	Google	예
+opus 5.5|thinking	0	30		1.142		1	Claude	아니오
+opus 5|high	0	17	17	1.116	2.552	10	Claude	예
+astra 6.3|low	0	5	8	1.095	0.342	1	OpenAI	예
+terra 6.1|high	0	2	5	1.095	0.228	1	OpenAI	예
+sonnet 5.5|none	0	25		1.056	4.007	12	Claude	아니오
+gemini 4 argon|none	0	26		1.053	2.306	11	Google	아니오
+minimax m4|xhigh	0	31		1.048	1.588	1	기타	아니오
+gemini 4 hydrogen|medium	0	7	10	1.043	0.662	2	Google	예
+deepseek 4.1|medium	0	32		1.026	0.284	1	기타	아니오
+muse 1.1|max	0	27		1.012	0.068	9	기타	아니오
+fable 5|medium	0	18	18	1.006	4.817	3	Claude	예
+hy4|high	0	28		1.003		11	기타	아니오
+minimax m4|medium	0	33		1.000	1.254	1	기타	아니오
+sol 6.2|low	0	1	2	1.000	0.158	1	OpenAI	예
+fable 5.1|low	-1	11	17	0.996	1.994	5	Claude	예
+sol 6|xhigh	-1	6	13	0.991	0.897	2	OpenAI	예
+kimi 3.1|max	-1	14		0.990	0.581	20	기타	아니오
+gpt 5.5|xhigh	-1	15		0.984	1.600	31	OpenAI	아니오
+muse|max	-1	16		0.982	3.369	19	기타	아니오
+sol 5.6|xhigh	-1	12	18	0.979	2.385	6	OpenAI	예
+dots3 note preview|max	-1	31		0.977	0.285	1	기타	아니오
+wonder full|none	-1	32		0.971	1.886	1	기타	아니오
+gemini 4 hydrogen|none	-1	17		0.964	1.866	9	Google	아니오
+opus 5|medium	-1	9	15	0.960	1.529	4	Claude	예
+ai co mathematician|none	-1	18		0.958		2	기타	아니오
+sonnet 5.5|thinking	-1	33		0.955		1	Claude	아니오
+gemini 3.7|high	-1	19		0.954	0.670	25	Google	아니오
+minimax m4|high	-1	35		0.953	1.377	1	기타	아니오
+minimax m4|low	-1	34		0.953	1.158	1	기타	아니오
+terra 5.6|max	-1	10	16	0.935	1.557	29	OpenAI	예
+haiku 5.5|max	-1	4	11	0.921	0.601	14	Claude	예
+gemini 3.8|high	-1	20		0.917	1.446	26	Google	아니오
+smaug agentic|none	-1	21		0.912	1.400	8	기타	아니오
+deepseek 4.1|low	-1	22		0.912	0.344	3	기타	아니오
+terra 6.1|none	-1	23		0.911	0.419	11	OpenAI	아니오
+sonnet 5.5|high	-1	8	14	0.905	0.844	7	Claude	예
+terra 6.1|medium	-1	1	4	0.895	0.149	2	OpenAI	예
+sol 6|high	-1	5	12	0.887	0.693	4	OpenAI	예
+gemini 4 argon|low	-1	24		0.886	0.508	3	Google	아니오
+mistral 5|max	-1	36		0.873	0.421	1	기타	아니오
+seed|high	-1	25		0.870		4	기타	아니오
+muse 1.3|xhigh	-1	26		0.866	0.833	16	기타	아니오
+wonder|none	-1	37		0.857	2.950	1	기타	아니오
+sol 6.1|low	-1	2	7	0.850	0.253	3	OpenAI	예
+deepseek 4.1|max	-1	27		0.848	0.314	23	기타	아니오
+opus 5|none	-1	28		0.838	5.462	8	Claude	아니오
+hy4|max	-1	38		0.823	0.186	1	기타	아니오
+gemini 3.8|medium	-1	29		0.821	1.382	5	Google	아니오
+grok 4.6|xhigh	-1	13	19	0.820	1.785	23	xAI	예
+opus 5.5|low	-1	7	13	0.819	0.736	4	Claude	예
+haiku 5.5|xhigh	-1	3	9	0.819	0.343	5	Claude	예
+fable 5|none	-1	30		0.816	9.201	3	Claude	아니오
+sol 5.6|high	-2	7	18	0.814	1.684	6	OpenAI	예
+grok 4.7|medium	-2	8	20	0.778	3.004	3	xAI	예
+luna 2026.07|max	-2	20		0.767	0.573	2	OpenAI	아니오
+muse|high	-2	21		0.765	0.906	9	기타	아니오
+glm 5.4|high	-2	38		0.762	2.895	1	기타	아니오
+kimi 3.1|high	-2	33		0.760		4	기타	아니오
+sol 6|medium	-2	3	11	0.757	0.531	3	OpenAI	예
+amazon ergo|none	-2	28		0.747	1.465	8	기타	아니오
+muse 1.3|max	-2	25		0.724	1.062	9	기타	아니오
+deepseek 4.1|high	-2	17		0.723	0.401	6	기타	아니오
+grok 4.6|medium	-2	6	18	0.723	1.416	4	xAI	예
+muse|medium	-2	22		0.723	0.948	4	기타	아니오
+ember 1|max	-2	39		0.720		1	기타	아니오
+opus 4.8|max	-2	10	21	0.719	4.301	30	Claude	예
+kimi 3|max	-2	31		0.715	2.961	14	기타	아니오
+union alpha|none	-2	34		0.712		8	기타	아니오
+muse 1.0|none	-2	30		0.690	1.632	8	기타	아니오
+muse 1.2|xhigh	-2	26		0.689	1.194	16	기타	아니오
+qwen 4|xhigh	-2	19		0.685	0.482	15	기타	아니오
+kimi 3.1|none	-2	29		0.681	1.601	11	기타	아니오
+glm 5.4|max	-2	32		0.670	4.456	9	기타	아니오
+muse|xhigh	-2	24		0.669	1.031	10	기타	아니오
+luna 6|max	-2	1	3	0.667	0.096	26	OpenAI	예
+luna 5.6|max	-2	2	10	0.659	0.441	29	OpenAI	예
+deepseek 4|low	-2	27		0.650	1.370	2	기타	아니오
+sol 5.6|medium	-2	4	16	0.643	1.129	6	OpenAI	예
+opus 4.8|medium	-2	12	22	0.638	4.283	3	Claude	예
+grok 4.5|medium	-2	9	21	0.635	2.574	2	xAI	예
+opus 5|low	-2	5	17	0.631	1.171	8	Claude	예
+ling 3.2 flash|none	-2	37		0.619	0.667	1	기타	아니오
+gpt 5.5|high	-2	23		0.613	0.961	8	OpenAI	아니오
+mimo 2.6|none	-2	15		0.609	0.104	2	Xiaomi	아니오
+fable 5|low	-2	13	23	0.603	3.481	6	Claude	예
+glm 5.3|max	-2	16		0.596	0.337	16	기타	아니오
+opus 5|thinking	-2	40		0.587		1	Claude	아니오
+opus 4.8|high	-2	11	22	0.586	2.571	10	Claude	예
+gemini 3.7|medium	-2	18		0.581	0.442	4	Google	아니오
+gpt 5.2|xhigh	-2	35		0.578		11	OpenAI	아니오
+grok 4.7|max	-2	36		0.577		3	xAI	아니오
+qwen 3.8|thinking	-2	41		0.575		1	기타	아니오
+muse 1.1|medium	-2	42		0.573		1	기타	아니오
+grok 4.7|high	-2	14	24	0.569	4.439	9	xAI	예
+haiku 5.5|high	-3	3	7	0.568	0.194	5	Claude	예
+terra 5.6|xhigh	-3	5	18	0.567	1.142	5	OpenAI	예
+sol 5.6|none	-3	30		0.566	2.338	10	OpenAI	아니오
+haiku 5.5|none	-3	18		0.560	0.727	12	Claude	아니오
+muse 1.3|none	-3	14		0.560	0.578	12	기타	아니오
+opus 4.7|xhigh	-3	29		0.549	2.247	21	Claude	아니오
+kimi 3|high	-3	32		0.542	3.599	6	기타	아니오
+luna 2026.07|xhigh	-3	12		0.526	0.413	2	OpenAI	아니오
+beam 2.0|none	-3	40		0.524		1	기타	아니오
+ernie 5.5|none	-3	36		0.524	1.000	1	기타	아니오
+glm 5.4|low	-3	37		0.524	2.377	1	기타	아니오
+aion 3.5 mini|high	-3	41		0.523		1	기타	아니오
+inkling small 2|xhigh	-3	35		0.516	0.515	1	기타	아니오
+mistral 4|max	-3	34		0.512	0.384	1	기타	아니오
+muse 1.3|high	-3	15		0.510	0.589	4	기타	아니오
+sonnet 5|xhigh	-3	7	20	0.506	1.630	18	Claude	예
+sonnet 5.5|medium	-3	4	11	0.501	0.444	4	Claude	예
+grok 4.7|none	-3	31		0.499	3.367	13	xAI	아니오
+grok 4.5|high	-3	6	19	0.497	1.252	16	xAI	예
+gemini 3|high	-3	19		0.495	0.782	9	Google	아니오
+opus 4.6|high	-3	24		0.494	1.650	15	Claude	아니오
+qwen 3.7|thinking	-3	42		0.493		1	기타	아니오
+grok 4.6|high	-3	8	21	0.483	1.770	13	xAI	예
+qwen 3.8|xhigh	-3	28		0.478	2.039	12	기타	아니오
+gpt 5.5|medium	-3	17		0.478	0.681	5	OpenAI	아니오
+ling 3.1 flash 1019|none	-3	38		0.476	2.798	1	기타	아니오
+nex n3 flash preview|max	-3	43		0.476		1	기타	아니오
+kimi 3|none	-3	23		0.475	1.608	30	기타	아니오
+qwen 3.8|max	-3	26		0.475	1.954	2	기타	아니오
+gemini 3.6|medium	-3	21		0.470	1.202	3	Google	아니오
+gemini 3.8|low	-3	13		0.468	0.542	3	Google	아니오
+inkling 2 small|none	-3	20		0.467	1.003	2	기타	아니오
+grok 4.7|xhigh	-3	10	25	0.459	3.593	25	xAI	예
+opus 4.7|max	-3	27		0.452	2.029	12	Claude	아니오
+mimo 2.6 pro|none	-3	2	6	0.450	0.138	14	Xiaomi	예
+opus 4.8|low	-3	9	24	0.449	3.082	7	Claude	예
+gpt 5.4|thinking	-3	44		0.439		1	OpenAI	아니오
+mistral 4|high	-3	25		0.430	1.807	13	기타	아니오
+opus 4.7|high	-3	33		0.429		4	Claude	아니오
+terra 6.1|low	-3	1	2	0.429	0.062	1	OpenAI	예
+hy4|none	-3	16		0.426	0.660	3	기타	아니오
+qwen 4|none	-3	39		0.413	2.868	1	기타	아니오
+gemini 3.6|high	-3	22		0.411	1.349	25	Google	아니오
+gemini 3.7|low	-3	11		0.403	0.316	3	Google	아니오
+terra 5.6|high	-4	9	15	0.399	0.783	4	OpenAI	예
+opus 4.5|low	-4	29		0.393	1.093	2	Claude	아니오
+glm 5.3|high	-4	15		0.390	0.176	3	기타	아니오
+muse|low	-4	20		0.387	0.512	3	기타	아니오
+joyai vl preview|none	-4	42		0.381		1	기타	아니오
+grok 4.6|low	-4	8	14	0.380	0.629	4	xAI	예
+gemini 3.1|high	-4	26		0.378	0.988	23	Google	아니오
+muse 1.1|xhigh	-4	22		0.375	0.763	14	기타	아니오
+grok 4.5|low	-4	12	20	0.373	1.432	3	xAI	예
+mimo 2.6 flash|none	-4	1	3	0.371	0.072	4	Xiaomi	예
+deepseek 4|max	-4	23		0.369	0.788	14	기타	아니오
+luna 5.6|xhigh	-4	7	12	0.367	0.478	5	OpenAI	예
+muse 1.1|high	-4	43		0.367		1	기타	아니오
+opus 4.6|max	-4	37		0.360		14	Claude	아니오
+muse 30|medium	-4	44		0.350		1	기타	아니오
+muse|minimal	-4	41		0.350	0.298	1	기타	아니오
+muse 1.3|medium	-4	21		0.348	0.528	2	기타	아니오
+luna 2026.07|high	-4	18		0.343	0.224	2	OpenAI	아니오
+inkling small|high	-4	19		0.341	0.504	2	기타	아니오
+seed 2.1|high	-4	38		0.338		4	기타	아니오
+sol 6|none	-4	25		0.336	0.848	6	OpenAI	아니오
+muse 1.2|medium	-4	45		0.333		1	기타	아니오
+glm 5.2|max	-4	28		0.329	1.000	12	기타	아니오
+muse 1.1|low	-4	46		0.328		1	기타	아니오
+deepseek 4|high	-4	31		0.321	1.573	9	기타	아니오
+grok 4.7|low	-4	10	17	0.317	0.976	4	xAI	예
+gpt 5.2|high	-4	27		0.309	0.996	22	OpenAI	아니오
+step 5 preview|none	-4	30		0.308	1.249	3	기타	아니오
+terra 5.6|none	-4	32		0.307	1.597	16	OpenAI	아니오
+jev latest|none	-4	40		0.306	0.015	1	기타	아니오
+sonnet 5.5|low	-4	5	10	0.305	0.325	4	Claude	예
+grok 4.6|none	-4	34		0.302	2.407	11	xAI	아니오
+grok 4.5|none	-4	24		0.300	0.790	15	xAI	아니오
+opus 4.8|none	-4	35		0.292	7.230	8	Claude	아니오
+minimax m3.1 flash|none	-4	17		0.291	0.208	10	기타	아니오
+gemini 3.7|none	-4	33		0.287	2.380	2	Google	아니오
+sonnet 5|high	-4	11	18	0.280	1.060	4	Claude	예
+opus 4.7|none	-4	36		0.271	7.281	8	Claude	아니오
+sol 6|low	-4	6	11	0.260	0.391	2	OpenAI	예
+deepseek 3.2|thinking	-4	47		0.259		1	기타	아니오
+sonnet 5|max	-4	13	23	0.247	2.588	13	Claude	예
+haiku 5.5|medium	-4	2	5	0.246	0.088	5	Claude	예
+glm 5.3|none	-4	16		0.244	0.193	27	기타	아니오
+deepseek 4.1|none	-4	14		0.241	0.106	17	기타	아니오
+opus 4.6|none	-4	39		0.240		12	Claude	아니오
+luna 6|xhigh	-4	3	6	0.234	0.110	3	OpenAI	예
+glm 5.1|xhigh	-4	48		0.221		1	기타	아니오
+luna 5.6|high	-4	4	9	0.212	0.288	4	OpenAI	예
+luna 6|high	-5	5	4	0.212	0.076	4	OpenAI	예
+sonnet 5|none	-5	122		0.210	1.995	8	Claude	아니오
+gemini 3.8|none	-5	105		0.209	1.284	16	Google	아니오
+gpt 5.2|medium	-5	141		0.204		10	OpenAI	아니오
+beam 1.0|xhigh	-5	126		0.203	2.306	2	기타	아니오
+opus 4.5|thinking	-5	142		0.199		2	Claude	아니오
+gemini 3.1|medium	-5	143		0.198		2	Google	아니오
+agnes 2.5 pro theta|none	-5	257		0.191	0.395	1	기타	아니오
+sol 4.5|none	-5	261		0.191	0.895	1	OpenAI	아니오
+qwen 3.8|none	-5	75		0.187	0.647	33	기타	아니오
+opus 4.5|high	-5	118		0.180	1.806	15	Claude	아니오
+gpt 5.4|xhigh	-5	77		0.180	0.714	28	OpenAI	아니오
+minimax m3|xhigh	-5	270		0.179		1	기타	아니오
+step 5|none	-5	96		0.171	1.083	9	기타	아니오
+gemini 3|low	-5	48		0.171	0.212	3	Google	아니오
+gemini 4 hydrogen|low	-5	7	8	0.168	0.179	2	Google	예
+seed 2.0|high	-5	144		0.159		4	기타	아니오
+grok 4.3|high	-5	145		0.157		6	xAI	아니오
+inkling small|xhigh	-5	89		0.154	0.874	8	기타	아니오
+sol 5.6|low	-5	11	15	0.151	0.683	8	OpenAI	예
+deepseek 4|xhigh	-5	271		0.148		1	기타	아니오
+ling 3.2 air|none	-5	272		0.143		1	기타	아니오
+mistral 4|medium	-5	265		0.143	1.237	1	기타	아니오
+quasar 1.2 358b|max	-5	248		0.143	0.114	1	기타	아니오
+qwen 4|high	-5	256		0.143	0.360	1	기타	아니오
+qwen 4|low	-5	255		0.143	0.342	1	기타	아니오
+grok 4.20|thinking	-5	273		0.141		1	xAI	아니오
+kimi 2.6|none	-5	88		0.136	0.871	25	기타	아니오
+gpt 5.4|medium	-5	146		0.131		5	OpenAI	아니오
+opus 4.7|medium	-5	274		0.129		1	Claude	아니오
+gpt 5.5|low	-5	66		0.128	0.442	7	OpenAI	아니오
+aion 3.5|high	-5	275		0.125		1	기타	아니오
+sonnet 4.6|medium	-5	107		0.114	1.302	15	Claude	아니오
+qwen 3.7|xhigh	-5	276		0.099		1	기타	아니오
+beam 1.0|high	-5	112		0.098	1.419	2	기타	아니오
+glm 5.3|low	-5	50		0.093	0.222	5	기타	아니오
+terra 5.6|medium	-5	10	13	0.093	0.473	6	OpenAI	예
+gemini 3.6|low	-5	90		0.088	0.877	7	Google	아니오
+o3|thinking	-5	277		0.080		1	OpenAI	아니오
+gemini 3|none	-5	51		0.079	0.234	17	Google	아니오
+composer 2.5|none	-5	49		0.078	0.219	2	기타	아니오
+gemini 3|minimal	-5	278		0.078		1	Google	아니오
+inkling 2 mini|xhigh	-5	147		0.070		7	기타	아니오
+muse 1.2|high	-5	279		0.067		1	기타	아니오
+muse 1.1|none	-5	76		0.065	0.713	4	기타	아니오
+glm 5.1|none	-5	148		0.064		14	기타	아니오
+sonnet 4.6|none	-5	135		0.059	4.793	13	Claude	아니오
+gemini 3.6|none	-5	110		0.048	1.361	7	Google	아니오
+glm 5.2|low	-5	149		0.048		5	기타	아니오
+muse 1.3|low	-5	254		0.047	0.330	1	기타	아니오
+gpt 5.4|high	-5	150		0.045		14	OpenAI	아니오
+glm 5.2|none	-5	98		0.042	1.115	21	기타	아니오
+gpt 5.5|none	-5	131		0.035	3.504	13	OpenAI	아니오
+opus 4.6|medium	-5	263		0.035	1.000	1	Claude	아니오
+luna 6|medium	-5	3	2	0.029	0.043	4	OpenAI	예
+muse 1.2|none	-5	93		0.021	0.947	2	기타	아니오
+kimi 2.6|xhigh	-5	280		0.017		1	기타	아니오
+inkling small|medium	-5	52		0.003	0.253	2	기타	아니오
+qwen 3.7|none	-5	65		0.000	0.441	27	기타	아니오
+inkling 2 mini|none	-5	258		0.000	0.517	1	기타	아니오
+nanbeige4.3 33b|none	-5	281		0.000		1	기타	아니오
+sonnet 5|medium	-5	13	16	-0.009	0.729	2	Claude	예
+gemini 3.5|high	-5	68		-0.012	0.476	30	Google	아니오
+opus 4.7|low	-5	151		-0.014		2	Claude	아니오
+luna 6|none	-5	22		-0.020	0.063	16	OpenAI	아니오
+opus 4.8|thinking	-5	282		-0.027		1	Claude	아니오
+inkling xhigh effort|xhigh	-5	108		-0.028	1.319	8	기타	아니오
+gpt 5.3|high	-5	283		-0.037		1	OpenAI	아니오
+jt 4.1 flash 236b a21b|none	-5	284		-0.048		1	기타	아니오
+grok 4.20|none	-5	58		-0.049	0.325	9	xAI	아니오
+grok 4.3|thinking	-5	285		-0.049		1	xAI	아니오
+haiku 5.5|low	-5	2	2	-0.052	0.043	6	Claude	예
+muse|none	-5	94		-0.054	0.994	15	기타	아니오
+qwen 3.8|low	-5	97		-0.056	1.109	3	기타	아니오
+deepseek 4|none	-5	61		-0.058	0.385	28	기타	아니오
+kimi 2.6|thinking	-5	79		-0.065	0.719	8	기타	아니오
+gpt 5.1|medium	-5	152		-0.072		5	OpenAI	아니오
+qwen 3.8|medium	-5	103		-0.082	1.265	3	기타	아니오
+gemini 3.1|none	-5	74		-0.082	0.644	20	Google	아니오
+gpt 5.1|high	-5	153		-0.082		9	OpenAI	아니오
+kimi 2.7|none	-5	70		-0.086	0.524	19	기타	아니오
+sonnet 4.5|high	-5	124		-0.088	2.046	6	Claude	아니오
+terra 5.6|low	-5	8	11	-0.092	0.351	8	OpenAI	예
+k2 horizon 375b a23b|none	-5	286		-0.095		1	기타	아니오
+opus 4.7|thinking	-5	287		-0.110		1	Claude	아니오
+gpt 5.2|low	-5	154		-0.120		9	OpenAI	아니오
+opus 4.5|none	-5	127		-0.123	2.392	18	Claude	아니오
+aion 3.0|none	-5	288		-0.124		1	기타	아니오
+inkling|xhigh	-5	101		-0.129	1.250	15	기타	아니오
+fable 5.0|max	-5	267		-0.130	2.000	1	Claude	아니오
+aion 3.0 mini|none	-5	289		-0.130		1	기타	아니오
+gpt 5|high	-5	119		-0.131	1.849	21	OpenAI	아니오
+sonnet 4.6|max	-5	155		-0.138		5	Claude	아니오
+opus 4.6|thinking	-5	290		-0.138		1	Claude	아니오
+beam 1.0|none	-5	41		-0.142	0.170	3	기타	아니오
+kimi 2.5|none	-5	54		-0.146	0.291	11	기타	아니오
+luna 5.6|none	-5	39		-0.151	0.163	12	OpenAI	아니오
+kimi 3|low	-5	100		-0.165	1.145	7	기타	아니오
+sonnet 4.6|low	-5	81		-0.171	0.750	2	Claude	아니오
+glm 5.2|medium	-5	291		-0.192		1	기타	아니오
+sonnet 4.6|high	-5	104		-0.204	1.278	5	Claude	아니오
+mistral 4|none	-5	55		-0.216	0.292	12	기타	아니오
+seed 1.8|high	-5	156		-0.228		4	기타	아니오
+writer: palmyra x5|none	-5	292		-0.231		1	기타	아니오
+nemotron 3 120b|none	-5	293		-0.231		1	기타	아니오
+glm 5.2|high	-5	294		-0.235		1	기타	아니오
+nanbeige4.3 3b|none	-5	295		-0.238		1	기타	아니오
+luna 2026.07|medium	-5	30		-0.243	0.087	2	OpenAI	아니오
+beam 1.0|medium	-5	84		-0.258	0.797	2	기타	아니오
+sonnet 4|high	-5	129		-0.262	3.042	2	Claude	아니오
+grok 4|none	-5	157		-0.265		8	xAI	아니오
+opus 4.8|xhigh	-5	14	22	-0.268	1.954	5	Claude	예
+luna 5.6|medium	-5	6	7	-0.268	0.118	6	OpenAI	예
+glm 5|none	-5	158		-0.268		10	기타	아니오
+grok 4|high	-5	268		-0.272	5.575	1	xAI	아니오
+apodex 1.1|none	-5	260		-0.286	0.667	1	기타	아니오
+k2 horizon 32b|none	-5	296		-0.286		1	기타	아니오
+k2 horizon mova 36b a4b|none	-5	297		-0.286		1	기타	아니오
+sol 4|none	-5	264		-0.286	1.167	1	OpenAI	아니오
+muse 1.3|minimal	-5	253		-0.295	0.199	1	기타	아니오
+o4|medium	-5	159		-0.295		8	OpenAI	아니오
+gpt 5.1|low	-5	160		-0.296		4	OpenAI	아니오
+llama 3.1 nemotron 253b|none	-5	298		-0.298		1	기타	아니오
+qwen 3.6|none	-5	99		-0.303	1.134	27	기타	아니오
+mercury 3|none	-5	249		-0.312	0.133	1	기타	아니오
+jev|none	-5	242		-0.320	0.033	1	기타	아니오
+mimo 2.5 pro|none	-5	40		-0.325	0.163	5	Xiaomi	아니오
+nanbeige4 3b thinking 2511|thinking	-5	299		-0.334		1	기타	아니오
+sonnet 5|low	-5	9	12	-0.339	0.440	3	Claude	예
+inkling small|low	-5	47		-0.340	0.204	2	기타	아니오
+gpt 5.4|low	-5	161		-0.354		6	OpenAI	아니오
+gemini 3.5|medium	-5	46		-0.358	0.203	3	Google	아니오
+sonnet 4.6|thinking	-5	300		-0.358		1	Claude	아니오
+cascade 2 30b|none	-5	301		-0.359		1	기타	아니오
+seed 1.6|thinking	-5	302		-0.360		1	기타	아니오
+nemotron 3 ultra|none	-5	92		-0.364	0.916	6	기타	아니오
+o3|high	-5	117		-0.364	1.698	13	OpenAI	아니오
+gemini 3.5|low	-5	26		-0.365	0.073	7	Google	아니오
+gemini 3.5|none	-5	59		-0.366	0.342	10	Google	아니오
+smaug nemotron 3.5 nvfp4|none	-5	37		-0.377	0.119	8	기타	아니오
+o4|high	-5	80		-0.379	0.731	23	OpenAI	아니오
+gpt 5|medium	-5	102		-0.380	1.260	23	OpenAI	아니오
+opus 4.1|high	-5	139		-0.386	8.634	8	Claude	아니오
+ox alpha max|none	-5	162		-0.388		8	기타	아니오
+minimax m3|none	-5	72		-0.391	0.555	23	기타	아니오
+sonnet 3.7|high	-5	114		-0.396	1.514	9	Claude	아니오
+gemini 2.5|high	-5	303		-0.406		1	Google	아니오
+qwen 3.5|none	-5	163		-0.409		12	기타	아니오
+sonnet 4.5|none	-5	113		-0.410	1.427	24	Claude	아니오
+inkling small|minimal	-5	43		-0.415	0.190	2	기타	아니오
+gpt 5.2|none	-5	83		-0.417	0.796	20	OpenAI	아니오
+deepseek 4|thinking	-5	304		-0.422		1	기타	아니오
+nemotron 3 ultra 550b a55b|none	-5	120		-0.424	1.861	9	기타	아니오
+mimo 2.5|none	-5	17		-0.426	0.034	2	Xiaomi	아니오
+kimi 2|none	-5	36		-0.427	0.116	10	기타	아니오
+inkling|high	-5	259		-0.429	0.544	1	기타	아니오
+k2 horizon 7b|none	-5	305		-0.429		1	기타	아니오
+mi:dm k 3.0 pro|none	-5	306		-0.429		1	기타	아니오
+minicpm5 15b a2.5b|none	-5	307		-0.429		1	기타	아니오
+o3|none	-5	106		-0.469	1.286	3	OpenAI	아니오
+deepseek 3.2|none	-5	29		-0.473	0.082	10	기타	아니오
+luna 6|low	-5	1	1	-0.489	0.013	3	OpenAI	예
+mistral 4.0|none	-5	308		-0.492		1	기타	아니오
+olmo 3 32b think|none	-5	309		-0.501		1	기타	아니오
+o4|low	-5	63		-0.503	0.391	16	OpenAI	아니오
+ling 3.0 flash fin|none	-5	246		-0.506	0.063	1	기타	아니오
+grok 0.1|none	-5	33		-0.513	0.102	12	xAI	아니오
+luna 2026.07|low	-5	20		-0.514	0.057	2	OpenAI	아니오
+beam 1.0|low	-5	67		-0.515	0.462	2	기타	아니오
+ernie 5.1|none	-5	164		-0.520		2	기타	아니오
+a.x k2|none	-5	310		-0.524		1	기타	아니오
+o3|medium	-5	115		-0.526	1.590	19	OpenAI	아니오
+gpt 120|low	-5	311		-0.528		1	OpenAI	아니오
+gemini 3.1|low	-5	165		-0.529		5	Google	아니오
+opus 4|thinking	-5	136		-0.530	6.148	2	Claude	아니오
+nemotron 3.5 super vl|none	-5	32		-0.554	0.100	13	기타	아니오
+mistral 3.5|thinking	-5	312		-0.559		1	기타	아니오
+mistral 4|thinking	-5	313		-0.559		1	기타	아니오
+inkling|none	-5	87		-0.559	0.851	15	기타	아니오
+mimo 2|none	-5	166		-0.564		2	Xiaomi	아니오
+gemini 2.5|none	-5	71		-0.564	0.524	25	Google	아니오
+hy3|none	-5	314		-0.570		1	기타	아니오
+k exaone 2.0|none	-5	315		-0.572		1	기타	아니오
+k2 horizon 3.7b|none	-5	316		-0.572		1	기타	아니오
+gpt 5|low	-5	91		-0.574	0.884	9	OpenAI	아니오
+luna 5.6|low	-5	4	3	-0.577	0.058	9	OpenAI	예
+haiku 4.5|high	-5	62		-0.578	0.386	2	Claude	아니오
+sonnet 4.5|thinking	-5	317		-0.584		1	Claude	아니오
+gpt 5.4|none	-5	64		-0.605	0.417	12	OpenAI	아니오
+o4|none	-5	167		-0.606		3	OpenAI	아니오
+gemini 2.5|thinking	-5	85		-0.607	0.800	3	Google	아니오
+sonnet 5|thinking	-5	318		-0.607		1	Claude	아니오
+opus 4.1|none	-5	137		-0.614	6.615	21	Claude	아니오
+glm 5.1|max	-5	262		-0.616	0.966	1	기타	아니오
+minimax m2.5|none	-5	319		-0.621		1	기타	아니오
+gemini 3.6|minimal	-5	53		-0.624	0.288	2	Google	아니오
+flint|none	-5	168		-0.639		4	기타	아니오
+gemini 3.6|thinking	-5	320		-0.646		1	Google	아니오
+o1|high	-5	169		-0.655		8	기타	아니오
+hermes 3 405b|none	-5	321		-0.659		1	기타	아니오
+command a|none	-5	322		-0.667		1	기타	아니오
+lfm3 1.7b|none	-5	250		-0.667	0.149	1	기타	아니오
+opus 4.6|low	-5	78		-0.679	0.718	3	Claude	아니오
+sonnet 20250219|thinking	-5	130		-0.681	3.444	2	Claude	아니오
+o1|medium	-5	170		-0.682		5	기타	아니오
+gemini 3.5|thinking	-5	323		-0.683		1	Google	아니오
+seed 1.6|none	-5	171		-0.689		6	기타	아니오
+o3|low	-5	172		-0.700		6	OpenAI	아니오
+o1 2024 12 17|high	-5	269		-0.707	17.438	1	기타	아니오
+mistral 4.0|thinking	-5	324		-0.709		1	기타	아니오
+granite 4.2 3b|none	-5	325		-0.714		1	기타	아니오
+granite 4.2 8b|none	-5	243		-0.714	0.035	1	기타	아니오
+gemma 4|none	-5	38		-0.715	0.138	21	기타	아니오
+sonnet 4|thinking	-5	128		-0.725	2.485	2	Claude	아니오
+olmo 3.1 32b think|none	-5	326		-0.726		1	기타	아니오
+grok 4.1|none	-5	327		-0.740		1	xAI	아니오
+thinking machines inkling|none	-5	328		-0.744		1	기타	아니오
+aion 2.0|none	-5	329		-0.748		1	기타	아니오
+thinking machines inkling|thinking	-5	330		-0.755		1	기타	아니오
+sonnet 20250219|none	-5	116		-0.767	1.657	2	Claude	아니오
+opus 4|high	-5	134		-0.803	4.584	3	Claude	아니오
+k2 horizon 0.9b|none	-5	331		-0.810		1	기타	아니오
+north mini code|none	-5	332		-0.810		1	기타	아니오
+o1|low	-5	173		-0.826		4	기타	아니오
+nemotron 3.5 super vl|medium	-5	28		-0.843	0.076	2	기타	아니오
+quasar alpha|none	-5	333		-0.849		1	기타	아니오
+gpt 20|medium	-5	174		-0.853		3	OpenAI	아니오
+nemotron 3.5 super vl|high	-5	44		-0.857	0.195	2	기타	아니오
+opus 4|none	-5	132		-0.857	3.935	15	Claude	아니오
+lfm3 vl 2b|none	-5	247		-0.857	0.105	1	기타	아니오
+nemotron 3 nano 4b|none	-5	334		-0.857		1	기타	아니오
+nvidia nemotron 3 nano 4b|none	-5	335		-0.857		1	기타	아니오
+ministral 3 14b|none	-5	175		-0.858		2	기타	아니오
+optimus alpha|none	-5	336		-0.884		1	기타	아니오
+sonnet 4|none	-5	125		-0.893	2.061	12	Claude	아니오
+grok 3|high	-5	23		-0.899	0.068	7	xAI	아니오
+glm 4.7|none	-5	176		-0.904		10	기타	아니오
+haiku 4.5|none	-5	12	16	-0.910	0.707	19	Claude	예
+glm 4.6|none	-5	177		-0.915		6	기타	아니오
+grok 4.3|none	-5	57		-0.917	0.317	16	xAI	아니오
+seed 2.0|none	-5	178		-0.936		3	기타	아니오
+qwq plus|none	-5	337		-0.965		1	기타	아니오
+minimax m2.7|none	-5	69		-0.968	0.502	3	기타	아니오
+mistral 3.5|none	-5	123		-0.973	2.007	6	기타	아니오
+sonnet 20241022|none	-5	109		-0.980	1.347	2	Claude	아니오
+nemotron 3.5 lightning|none	-5	34		-0.985	0.104	2	기타	아니오
+ling 3.0 flash|none	-5	245		-0.995	0.057	1	기타	아니오
+inkling small|none	-5	24		-1.000	0.069	7	기타	아니오
+sonnet 3.7|none	-5	111		-1.001	1.417	17	Claude	아니오
+grok 3|none	-5	95		-1.005	1.031	9	xAI	아니오
+qwen 3|thinking	-5	338		-1.014		1	기타	아니오
+gpt 5|none	-5	179		-1.019		11	OpenAI	아니오
+gpt 120|high	-5	35		-1.024	0.108	7	OpenAI	아니오
+grok 3|low	-5	27		-1.033	0.074	6	xAI	아니오
+qwen 3|none	-5	25		-1.039	0.071	16	기타	아니오
+ernie 5.0|none	-5	339		-1.045		1	기타	아니오
+cohere command r|none	-5	340		-1.061		1	기타	아니오
+deepseek 3.1|none	-5	42		-1.085	0.178	3	기타	아니오
+longcat flash chat|none	-5	341		-1.088		1	기타	아니오
+hermes 3 70b|none	-5	342		-1.095		1	기타	아니오
+deepseek 1|none	-5	82		-1.106	0.757	16	기타	아니오
+laguna xs 2.1|none	-5	343		-1.110		1	기타	아니오
+ministral 3 8b|none	-5	180		-1.111		2	기타	아니오
+gpt 5.1|none	-5	181		-1.116		8	OpenAI	아니오
+deepseek 2|none	-5	344		-1.120		1	기타	아니오
+gpt 5.3|none	-5	121		-1.122	1.921	2	OpenAI	아니오
+gpt 4.5|none	-5	140		-1.157	17.128	7	OpenAI	아니오
+opus 4.1|thinking	-5	345		-1.174		1	Claude	아니오
+gemini 1206|none	-5	346		-1.177		1	Google	아니오
+gpt 4.1|none	-5	60		-1.186	0.370	35	OpenAI	아니오
+qwq 32b|none	-5	182		-1.190		4	기타	아니오
+o1 mini|high	-5	183		-1.197		5	기타	아니오
+gpt 20|high	-5	184		-1.205		3	OpenAI	아니오
+o1 preview 2024 09 12|none	-5	347		-1.207		1	기타	아니오
+gemini 3.1|thinking	-5	348		-1.222		1	Google	아니오
+gpt 20|low	-5	185		-1.242		3	OpenAI	아니오
+o1 mini|medium	-5	186		-1.246		5	기타	아니오
+llama 3.3 nemotron 49b|none	-5	349		-1.257		1	기타	아니오
+gemma 4|thinking	-5	350		-1.270		1	기타	아니오
+gemini 3|thinking	-5	351		-1.271		1	Google	아니오
+o1 mini 2024 09 12|none	-5	266		-1.291	1.737	1	기타	아니오
+gpt 5.4|minimal	-5	86		-1.293	0.803	3	OpenAI	아니오
+o1 preview|none	-5	187		-1.297		3	기타	아니오
+terra 5.6|minimal	-5	138		-1.310	7.092	3	OpenAI	아니오
+deepseek 3|none	-5	45		-1.314	0.199	17	기타	아니오
+gpt 120|medium	-5	188		-1.323		2	OpenAI	아니오
+glm 4.5|none	-5	189		-1.344		4	기타	아니오
+magistral small 1.0|none	-5	190		-1.349		3	기타	아니오
+jev 1.13|none	-5	31		-1.368	0.087	4	기타	아니오
+ministral 3 3b|none	-5	191		-1.381		2	기타	아니오
+thinking machines inkling small|high	-5	352		-1.383		1	기타	아니오
+gemini 3.5|minimal	-5	56		-1.404	0.317	5	Google	아니오
+haiku 4.5|minimal	-5	133		-1.415	4.090	3	Claude	아니오
+luna 2026.07|none	-5	16		-1.440	0.034	2	OpenAI	아니오
+gemini 2.0|none	-5	19		-1.441	0.042	25	Google	아니오
+magistral small 1.2|none	-5	192		-1.449		2	기타	아니오
+cydonia 24b v4.1|none	-5	353		-1.454		1	기타	아니오
+laguna s 2.1|none	-5	354		-1.458		1	기타	아니오
+arcee ai: trinity mini|none	-5	355		-1.473		1	기타	아니오
+mistral 3.2|none	-5	193		-1.523		3	기타	아니오
+mercury 2.5|none	-5	251		-1.543	0.177	1	기타	아니오
+qwen 2025|none	-5	356		-1.569		1	기타	아니오
+llama 4 maverick|none	-5	194		-1.569		6	기타	아니오
+phi 4|none	-5	195		-1.588		3	기타	아니오
+haiku 20241022|none	-5	73		-1.607	0.567	2	Claude	아니오
+mistral 2411|none	-5	357		-1.627		1	기타	아니오
+qwen|none	-5	196		-1.628		6	기타	아니오
+sonnet 3.5|none	-5	197		-1.646		14	Claude	아니오
+grok 2|none	-5	198		-1.661		5	xAI	아니오
+gemini 2.0|high	-5	241		-1.673	0.021	1	Google	아니오
+deepseek 2.5|none	-5	244		-1.693	0.048	1	기타	아니오
+mistral 3|none	-5	199		-1.702		7	기타	아니오
+llama 4 maverick 17b 128e|none	-5	358		-1.713		1	기타	아니오
+llama 4 scout 17b 16e instruct|none	-5	359		-1.737		1	기타	아니오
+qwen 2.5|none	-5	200		-1.745		8	기타	아니오
+jamba 1.5 mini|none	-5	201		-1.775		7	기타	아니오
+llama 3.1 405b|none	-5	202		-1.804		10	기타	아니오
+llama 3.3 70b|none	-5	203		-1.820		10	기타	아니오
+gpt 120|none	-5	21		-1.840	0.060	3	OpenAI	아니오
+gigachat 2 max|none	-5	360		-1.875		1	기타	아니오
+yi lightning|none	-5	361		-1.879		1	기타	아니오
+mistral 3.1|none	-5	204		-1.883		5	기타	아니오
+nemotron 3 super|none	-5	362		-1.905		1	기타	아니오
+mistral 2|none	-5	205		-1.910		13	기타	아니오
+llama 3.3 70b instruct|none	-5	363		-1.916		1	기타	아니오
+command a 03 2025 quality|none	-5	364		-1.920		1	기타	아니오
+gpt 4|none	-5	15		-1.930	0.030	25	OpenAI	아니오
+codestral 25.01|none	-5	252		-1.963	0.185	1	기타	아니오
+haiku 3.5|none	-5	206		-1.966		6	Claude	아니오
+llama 4 scout|none	-5	207		-1.976		5	기타	아니오
+gemini 1.5|none	-5	208		-1.981		13	Google	아니오
+opus 3|none	-5	209		-1.983		5	Claude	아니오
+llama 3.1 70b|none	-5	210		-2.000		11	기타	아니오
+tülu 3 70b|none	-5	211		-2.001		3	기타	아니오
+openhands lm 32b v0.1|none	-5	365		-2.010		1	기타	아니오
+inception mercury 2|none	-5	366		-2.043		1	기타	아니오
+olmo 3 7b think|none	-5	367		-2.049		1	기타	아니오
+qwen 2|none	-5	212		-2.055		2	기타	아니오
+llama 3.2 90b|none	-5	213		-2.116		3	기타	아니오
+llama 4 maverick 🆕|none	-5	214		-2.141		7	기타	아니오
+wizardlm 2 8x22b|none	-5	215		-2.170		3	기타	아니오
+eurus 2 7b prime|none	-5	368		-2.172		1	기타	아니오
+gemma 3|none	-5	216		-2.239		13	기타	아니오
+nemotron 3 nano|none	-5	369		-2.269		1	기타	아니오
+llama 3.1 8b instruct|none	-5	370		-2.276		1	기타	아니오
+llama 3 70b|none	-5	217		-2.297		3	기타	아니오
+gigachat 2 pro|none	-5	371		-2.341		1	기타	아니오
+yi 1.5 34b|none	-5	218		-2.346		2	기타	아니오
+mixtral 8x22b|none	-5	219		-2.350		2	기타	아니오
+hermes 2 theta llama 3 70b|none	-5	220		-2.362		3	기타	아니오
+llama 3.2 3b instruct|none	-5	372		-2.372		1	기타	아니오
+claude 2.1|none	-5	221		-2.374		2	기타	아니오
+sonnet 3|none	-5	222		-2.418		3	Claude	아니오
+llama 3.1 8b|none	-5	223		-2.468		3	기타	아니오
+gemma 2|none	-5	224		-2.490		3	기타	아니오
+qwen 1.5|none	-5	373		-2.503		1	기타	아니오
+mistral|none	-5	18		-2.514	0.041	5	기타	아니오
+haiku 3|none	-5	225		-2.542		4	Claude	아니오
+ministral 8b|none	-5	226		-2.542		3	기타	아니오
+phi 3 medium 14b|none	-5	227		-2.549		2	기타	아니오
+ministral 3b|none	-5	228		-2.587		3	기타	아니오
+claude 2|none	-5	229		-2.597		3	기타	아니오
+command r|none	-5	230		-2.659		7	기타	아니오
+dbrx|none	-5	231		-2.666		2	기타	아니오
+gemini 1.0|none	-5	232		-2.684		3	Google	아니오
+gpt 3.5|none	-5	233		-2.725		5	OpenAI	아니오
+gigachat 2|none	-5	374		-2.745		1	기타	아니오
+mixtral 8x7b|none	-5	234		-2.800		2	기타	아니오
+llama 3.2 1b|none	-5	235		-2.844		2	기타	아니오
+llama 3.2 1b instruct|none	-5	375		-2.850		1	기타	아니오
+llama 3 8b|none	-5	236		-2.876		3	기타	아니오
+deepseek 67|none	-5	237		-2.947		3	기타	아니오
+yi 34b|none	-5	238		-3.173		2	기타	아니오
+nemotron 3 30b|none	-5	376		-3.257		1	기타	아니오
+llama 2 70b|none	-5	239		-3.303		3	기타	아니오
+mistral 7|none	-5	240		-3.345		3	기타	아니오
